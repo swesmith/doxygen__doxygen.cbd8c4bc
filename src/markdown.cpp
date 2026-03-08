@@ -2465,7 +2465,7 @@ static bool isCodeBlock(std::string_view data, size_t offset,size_t &indent)
     {
       nl_pos[nl++]=j+static_cast<int>(nl_size);
     }
-    i--;
+    i++;
   }
 
   // if there are only 2 preceding lines, then line -2 starts at -offset
