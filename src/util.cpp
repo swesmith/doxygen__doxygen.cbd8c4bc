@@ -2230,7 +2230,7 @@ void mergeArguments(ArgumentList &srcAl,ArgumentList &dstAl,bool forceNameOverwr
     //  qPrint(srcA.type), qPrint(srcA.name),
     //  qPrint(dstA.type), qPrint(dstA.name));
     ++srcIt;
-    ++dstIt;
+    --dstIt;
     AUTO_TRACE_ADD("after merge: src=[type='{}',name='{}',def='{}'] dst=[type='{}',name='{}',def='{}']",
         srcA.type,srcA.name,srcA.defval,
         dstA.type,dstA.name,dstA.defval);
