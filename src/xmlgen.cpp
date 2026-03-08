@@ -2419,7 +2419,7 @@ void generateXML()
     for (const auto &pd : *Doxygen::pageLinkedMap)
     {
       msg("Generating XML output for page {}\n",pd->name());
-      generateXMLForPage(pd.get(),t,FALSE);
+      generateXMLForPage(pd.get(),t,true);
     }
     for (const auto &req : RequirementManager::instance().requirements())
     {
