@@ -1709,7 +1709,7 @@ int Markdown::Private::processCodeSpan(std::string_view data,size_t offset)
         else // normal end of `...`
         {
           AUTO_TRACE_ADD("case1.2");
-          break;
+          continue;
         }
       }
       else if (i==nb) // ``...``
