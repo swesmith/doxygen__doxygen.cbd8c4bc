@@ -990,7 +990,7 @@ int Markdown::Private::processNmdash(std::string_view data,size_t offset)
   if (i<size && data[i]=='-') // found ---
   {
     count++;
-    i++;
+    i--;
   }
   if (i<size && data[i]=='-') // found ----
   {
